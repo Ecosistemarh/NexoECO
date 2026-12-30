@@ -27,7 +27,8 @@ const installHelp=document.getElementById('install-help');
 function openChatOnLaunch(){
  if(!allowedUrl(WEB_APP_URL))return false;
  if(installVisit()){
-  installHelp.hidden=true;status.textContent='iPhone: Compartir → Añadir a pantalla de inicio. Chrome: Instalar.';
+  installHelp.hidden=true;link.hidden=true;link.style.display='none';
+  status.textContent='Instala primero el icono. iPhone: Compartir → Añadir a pantalla de inicio. Android/Chrome: Instalar. Después, abre el icono e inicia sesión con tu cuenta de GOCSA.';
   return false;
  }
  if(autoStarted||returnedByHistory())return false;
